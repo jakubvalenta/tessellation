@@ -29,7 +29,7 @@ $ make setup
 
 Install these dependencies manually:
 
-- Python >= 3.10
+- Python >= 3.11
 - yarn
 - poetry
 
